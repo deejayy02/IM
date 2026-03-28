@@ -1,0 +1,23 @@
+C:\Users\Janerisse\Source\Repos\LIbrary-management\bin\Debug\LIbrary Dashboard.exe.config
+C:\Users\Janerisse\Source\Repos\LIbrary-management\bin\Debug\LIbrary Dashboard.exe
+C:\Users\Janerisse\Source\Repos\LIbrary-management\bin\Debug\LIbrary Dashboard.pdb
+C:\Users\Janerisse\Source\Repos\LIbrary-management\bin\Debug\Guna.UI2.dll
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary Dashboard.csproj.AssemblyReference.cache
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.Addbook.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.Addform.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.frmDashboard.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.Form2.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.FrmManageBooks.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.frmManageAcc.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.Properties.Resources.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary Dashboard.csproj.GenerateResource.cache
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary Dashboard.csproj.CoreCompileInputs.cache
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary .2305127D.Up2Date
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary Dashboard.exe
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary Dashboard.pdb
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary Dashboard.exe.config
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.Stafflog.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.issueBooks.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.membersForm.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.returnForm.resources
+C:\Users\Janerisse\Source\Repos\LIbrary-management\obj\Debug\LIbrary_Dashboard.staffbook.resources
